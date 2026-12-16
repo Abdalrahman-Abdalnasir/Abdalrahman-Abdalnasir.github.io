@@ -89,6 +89,12 @@ h2{font-size:clamp(26px,3.4vw,34px);line-height:1.25;margin:8px 0 26px;letter-sp
 .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .proj{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:border-color .2s}
 .proj:hover{border-color:#2b3b5e}
+.shot{display:block;margin:-24px -24px 18px;aspect-ratio:16/9;overflow:hidden;border-radius:var(--radius) var(--radius) 0 0;border-bottom:1px solid var(--line);background:#0e1626}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .4s}
+.proj:hover .shot img{transform:scale(1.03)}
+.shot.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#9fb3d1;background:radial-gradient(circle at 30% 20%,rgba(34,211,238,.18),transparent 55%),radial-gradient(circle at 80% 90%,rgba(99,102,241,.18),transparent 55%),#0e1626}
+.shot.ph .ico{width:44px;height:44px;color:var(--accent);stroke-width:1.4}
+.shot.ph span{font-size:13px;letter-spacing:.02em}
 .proj .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:8px}
 .proj h3{font-size:19px;line-height:1.35}
 .badge{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(34,211,238,.1);color:var(--accent);white-space:nowrap}
@@ -121,11 +127,13 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
   .cbox{padding:28px 18px}
   .hire{display:none}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.proj{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.proj,.shot img{transition:none}.proj:hover .shot img{transform:none}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
@@ -242,6 +250,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
       <div class="projects">
 
         <article class="proj">
+          <div class="shot"><img src="images/greencodes.webp" width="975" height="613" alt="Green Codes HSE platform screenshot" loading="lazy" decoding="async"></div>
           <div class="top"><h3>Green Codes HSE Platform</h3><span class="badge"><span lang="en">Saudi enterprise</span><span lang="ar">شركات سعودية</span></span></div>
           <p lang="en">A health, safety and environment platform used by enterprise clients in Saudi Arabia. I build features across the Laravel backend and React frontend, including Salamtak, the National Housing Company's app for risk reporting and incident tracking.</p>
           <p lang="ar">منصة للصحة والسلامة والبيئة يستخدمها عملاء من الشركات في السعودية. أطوّر ميزات في الخلفية بـ Laravel والواجهة بـ React، ومنها تطبيق سلامتك للشركة الوطنية للإسكان للإبلاغ عن المخاطر وتتبّع الحوادث.</p>
@@ -250,6 +259,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
         </article>
 
         <article class="proj">
+          <div class="shot"><img src="images/monshaat.webp" width="1000" height="473" alt="Monshaat portal home page" loading="lazy" decoding="async"></div>
           <div class="top"><h3><span lang="en">Monshaat</span><span lang="ar">منشآت</span></h3><span class="badge"><span lang="en">Government</span><span lang="ar">جهة حكومية</span></span></div>
           <p lang="en">The Ministry of Commerce portal for small and medium businesses in Saudi Arabia. I worked on its features and integrations in PHP and Drupal with Scope Company.</p>
           <p lang="ar">بوابة وزارة التجارة للمنشآت الصغيرة والمتوسطة في السعودية. عملت على ميزاتها وتكاملاتها بـ PHP وDrupal مع شركة Scope.</p>
@@ -258,6 +268,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
         </article>
 
         <article class="proj">
+          <div class="shot ph" aria-hidden="true"><svg class="ico"><use href="#i-shield"/></svg><span lang="en">Government platform · private</span><span lang="ar">منصة حكومية · خاصة</span></div>
           <div class="top"><h3><span lang="en">Tumouh</span><span lang="ar">طموح</span></h3><span class="badge"><span lang="en">Government</span><span lang="ar">جهة حكومية</span></span></div>
           <p lang="en">A Saudi government platform under the Ministry of Commerce. I built Laravel modules and REST APIs for it.</p>
           <p lang="ar">منصة حكومية سعودية تابعة لوزارة التجارة. بنيت لها وحدات Laravel وواجهات REST API.</p>
@@ -266,6 +277,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
         </article>
 
         <article class="proj">
+          <div class="shot ph" aria-hidden="true"><svg class="ico"><use href="#i-box"/></svg><span lang="en">Internal system · private</span><span lang="ar">نظام داخلي · خاص</span></div>
           <div class="top"><h3><span lang="en">Warehouse Management System</span><span lang="ar">نظام إدارة المستودعات</span></h3><span class="badge">Ultra Soft</span></div>
           <p lang="en">An inventory and warehouse system. I built the Laravel APIs and the React screens, with workflow features that made day-to-day stock work faster.</p>
           <p lang="ar">نظام للمخزون والمستودعات. بنيت واجهات API بـ Laravel وشاشات React، مع ميزات لسير العمل تسرّع إدارة المخزون اليومية.</p>
@@ -274,6 +286,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
         </article>
 
         <article class="proj">
+          <div class="shot"><img src="images/galeloo.webp" width="1000" height="453" alt="Galeloo marketplace page" loading="lazy" decoding="async"></div>
           <div class="top"><h3>Galeloo</h3><span class="badge"><span lang="en">Social platform</span><span lang="ar">منصة تواصل</span></span></div>
           <p lang="en">An Arabic social media platform built around privacy and security. Full-stack work on the Laravel backend and the React frontend.</p>
           <p lang="ar">منصة تواصل اجتماعي عربية تركّز على الخصوصية والأمان. عمل Full-Stack على الخلفية بـ Laravel والواجهة بـ React.</p>
@@ -282,6 +295,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
         </article>
 
         <article class="proj">
+          <div class="shot"><img src="images/qa2.webp" width="873" height="671" alt="QA2 team portal sign-in screen" loading="lazy" decoding="async"></div>
           <div class="top"><h3>QA2 Team Portal</h3><span class="badge"><span lang="en">Enterprise</span><span lang="ar">شركات</span></span></div>
           <p lang="en">A portal for managing teams and workflows, with role-based access control so each user sees only what their role allows.</p>
           <p lang="ar">بوابة لإدارة الفرق وسير العمل، مع صلاحيات حسب الدور بحيث يرى كل مستخدم ما يسمح به دوره فقط.</p>
