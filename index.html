@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AbdulRahman AbdelNasser | Full-Stack Developer (Laravel)</title>
+<meta name="description" content="Full-Stack Developer in Cairo. Laravel backends, REST APIs and React for Saudi government and enterprise platforms. Open to remote roles and freelance work.">
+<meta property="og:title" content="AbdulRahman AbdelNasser | Full-Stack Developer (Laravel)">
+<meta property="og:description" content="Laravel backends, REST APIs and React. 3+ years on Saudi government and enterprise platforms.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1120">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306b6d4'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%230b1120'%3EAA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1120;--bg2:#0f172a;--card:#111a2e;--line:#1e2a44;
+  --text:#e5edf8;--muted:#94a3b8;--accent:#22d3ee;--accent2:#06b6d4;--ok:#34d399;
+  --radius:16px;--max:1080px;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+html[lang="ar"] body{font-family:"IBM Plex Sans Arabic",var(--font);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+/* language switching: show only the active language */
+html[lang="en"] [lang="ar"],html[lang="ar"] [lang="en"]{display:none!important}
+.ico{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+html[dir="rtl"] .flip{transform:scaleX(-1)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(11,17,32,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent2);color:var(--bg);font-size:14px}
+.links{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.right{display:flex;align-items:center;gap:10px}
+.lang{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.lang:hover{border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:11px 18px;font-weight:600;font-size:15px;transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:#04202a}
+.btn-primary:hover{background:#67e8f9}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent)}
+.btn-sm{padding:8px 14px;font-size:14px}
+
+/* hero */
+.hero{padding:88px 0 64px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted);background:var(--bg2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(52,211,153,.15)}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.12;margin:22px 0 10px;letter-spacing:-.02em;font-weight:800}
+.role{font-size:clamp(19px,2.4vw,24px);color:var(--accent);font-weight:600}
+.lead{max-width:680px;color:var(--muted);font-size:18px;margin:18px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.fact strong{display:block;font-size:24px;font-weight:700}
+.fact span{color:var(--muted);font-size:14px}
+
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--line)}
+.kicker{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+html[lang="ar"] .kicker{letter-spacing:0}
+h2{font-size:clamp(26px,3.4vw,34px);line-height:1.25;margin:8px 0 26px;letter-spacing:-.01em}
+.about p{max-width:760px;color:var(--muted);font-size:17px;margin-bottom:14px}
+
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.skill h3{font-size:16px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.skill h3 .ico{color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{font-size:13px;padding:4px 10px;border-radius:999px;background:#0b1528;border:1px solid var(--line);color:#cbd5e1}
+
+.timeline{display:grid;gap:14px}
+.job{display:grid;grid-template-columns:200px 1fr;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.job .when{color:var(--accent);font-weight:600;font-size:15px}
+.job .where{color:var(--muted);font-size:14px}
+.job h3{font-size:18px;margin-bottom:4px}
+.job p{color:var(--muted)}
+.edu{margin-top:14px;color:var(--muted);font-size:15px}
+.edu b{color:var(--text)}
+
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.proj{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:border-color .2s}
+.proj:hover{border-color:#2b3b5e}
+.proj .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:8px}
+.proj h3{font-size:19px;line-height:1.35}
+.badge{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(34,211,238,.1);color:var(--accent);white-space:nowrap}
+.proj p{color:var(--muted);margin-bottom:16px;flex:1}
+.proj .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.plinks{display:flex;flex-wrap:wrap;gap:14px}
+.plink{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-weight:600;font-size:14px}
+.plink:hover{text-decoration:underline}
+.private{font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+.more{margin-top:18px;color:var(--muted);font-size:15px}
+.more a{color:var(--accent)}
+.more a:hover{text-decoration:underline}
+
+.contact{background:linear-gradient(180deg,var(--bg2),var(--bg));}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:40px;text-align:center}
+.cbox p{color:var(--muted);max-width:560px;margin:0 auto 26px;font-size:17px}
+.cbox .cta{justify-content:center}
+footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
+
+@media (max-width:900px){
+  .skills{grid-template-columns:repeat(2,1fr)}
+  .projects{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:6px}
+  .links{display:none}
+}
+@media (max-width:560px){
+  .hero{padding:56px 0 44px}
+  .facts{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr}
+  .cbox{padding:28px 18px}
+  .hire{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.proj{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.2 9.1 4.5 4.5 0 0 0 7 18z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20 11.6A8.4 8.4 0 0 1 7.6 19L3.5 20.5 5 16.6A8.4 8.4 0 1 1 20 11.6z"/><path d="M9 8.8c.2 2.6 2.4 4.9 5.2 5.4l1-1.2-1.6-.9-.8.7a4 4 0 0 1-2.1-2.1l.7-.8-.9-1.6z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5c0-1.7 1.1-3 2.6-3s2.4 1 2.4 2.8V17"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><b>AA</b><span lang="en">AbdulRahman</span><span lang="ar">عبدالرحمن</span></a>
+    <nav class="links">
+      <a href="#about"><span lang="en">About</span><span lang="ar">نبذة</span></a>
+      <a href="#skills"><span lang="en">Skills</span><span lang="ar">المهارات</span></a>
+      <a href="#experience"><span lang="en">Experience</span><span lang="ar">الخبرات</span></a>
+      <a href="#projects"><span lang="en">Projects</span><span lang="ar">المشاريع</span></a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="ar">تواصل</span></a>
+    </nav>
+    <div class="right">
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language"><span lang="en">العربية</span><span lang="ar">English</span></button>
+      <a class="btn btn-primary btn-sm hire" href="https://wa.me/201140062724" target="_blank" rel="noopener"><span lang="en">Hire me</span><span lang="ar">تواصل معي</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="pill"><span class="dot"></span><span lang="en">Open to remote roles and freelance work</span><span lang="ar">متاح للعمل عن بُعد والمشاريع الحرة</span></span>
+    <h1><span lang="en">AbdulRahman AbdelNasser</span><span lang="ar">عبدالرحمن عبدالناصر</span></h1>
+    <div class="role"><span lang="en">Full-Stack Developer · Laravel &amp; REST APIs</span><span lang="ar">مطوّر Full-Stack · Laravel وواجهات REST API</span></div>
+    <p class="lead">
+      <span lang="en">I build Laravel backends, REST APIs and the React screens that sit on top of them. For 3+ years I've worked on Saudi government and enterprise platforms, including Monshaat and an HSE system used by the National Housing Company. Based in Cairo, Egypt.</span>
+      <span lang="ar">أبني أنظمة Laravel وواجهات REST API وشاشات React التي تعمل فوقها. أعمل منذ أكثر من 3 سنوات على منصات حكومية ومنصات شركات في السعودية، منها منشآت ونظام للسلامة المهنية تستخدمه الشركة الوطنية للإسكان. مقيم في القاهرة.</span>
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#projects"><span lang="en">See my work</span><span lang="ar">اطّلع على أعمالي</span><svg class="ico flip"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost" href="https://wa.me/201140062724" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg><span lang="en">Message me on WhatsApp</span><span lang="ar">راسلني على واتساب</span></a>
+    </div>
+    <div class="facts">
+      <div class="fact"><strong>3+</strong><span lang="en">years of professional work</span><span lang="ar">سنوات من العمل الاحترافي</span></div>
+      <div class="fact"><strong>Laravel</strong><span lang="en">backends, REST APIs and integrations</span><span lang="ar">أنظمة خلفية وواجهات API وتكاملات</span></div>
+      <div class="fact"><strong lang="en">Saudi gov</strong><strong lang="ar">جهات سعودية</strong><span lang="en">and enterprise platforms in production</span><span lang="ar">ومنصات شركات تعمل في الإنتاج</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="kicker"><span lang="en">About</span><span lang="ar">نبذة</span></div>
+      <h2><span lang="en">From the database to the server</span><span lang="ar">من قاعدة البيانات حتى السيرفر</span></h2>
+      <p lang="en">I take a feature from the database design to the API to deployment. I write tests, keep the code readable and set up the server and CI myself, so a client doesn't need a separate DevOps person.</p>
+      <p lang="ar">أتولّى الميزة من تصميم قاعدة البيانات إلى الـ API ثم النشر. أكتب الاختبارات، وأحافظ على كود واضح، وأجهّز السيرفر والـ CI بنفسي، فلا يحتاج العميل إلى شخص DevOps منفصل.</p>
+      <p lang="en">Security matters to me: I've found critical vulnerabilities in a production system and helped the team patch them.</p>
+      <p lang="ar">أهتم بالأمان: اكتشفت ثغرات حرجة في نظام يعمل في الإنتاج وساعدت الفريق في إصلاحها.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="kicker"><span lang="en">Skills</span><span lang="ar">المهارات</span></div>
+      <h2><span lang="en">What I work with</span><span lang="ar">الأدوات التي أعمل بها</span></h2>
+      <div class="skills">
+        <div class="skill"><h3><svg class="ico"><use href="#i-server"/></svg>Backend</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">REST APIs</span><span class="tag">Drupal</span><span class="tag">Node.js / Express</span></div></div>
+        <div class="skill"><h3><svg class="ico"><use href="#i-db"/></svg><span lang="en">Databases</span><span lang="ar">قواعد البيانات</span></h3><div class="tags"><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">MongoDB</span></div></div>
+        <div class="skill"><h3><svg class="ico"><use href="#i-screen"/></svg>Frontend</h3><div class="tags"><span class="tag">React</span><span class="tag">Vue</span><span class="tag">JavaScript</span><span class="tag">HTML / CSS / Sass</span><span class="tag">Tailwind</span></div></div>
+        <div class="skill"><h3><svg class="ico"><use href="#i-cloud"/></svg>DevOps</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Nginx</span><span class="tag">Linux</span><span class="tag">GitHub Actions CI/CD</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="kicker"><span lang="en">Experience</span><span lang="ar">الخبرات</span></div>
+      <h2><span lang="en">Where I've worked</span><span lang="ar">أين عملت</span></h2>
+      <div class="timeline">
+        <div class="job">
+          <div><div class="when"><span lang="en">Aug 2025 to present</span><span lang="ar">أغسطس 2025 حتى الآن</span></div><div class="where"><span lang="en">On-site</span><span lang="ar">من المقر</span></div></div>
+          <div><h3>Full-Stack Developer · Green Codes</h3>
+            <p lang="en">Building the Green Codes HSE platform with Laravel and React for enterprise clients in Saudi Arabia, including Salamtak for the National Housing Company.</p>
+            <p lang="ar">أطوّر منصة Green Codes للسلامة المهنية باستخدام Laravel وReact لعملاء من الشركات في السعودية، ومنها تطبيق سلامتك للشركة الوطنية للإسكان.</p></div>
+        </div>
+        <div class="job">
+          <div><div class="when">2024 – 2025</div><div class="where"><span lang="en">Remote</span><span lang="ar">عن بُعد</span></div></div>
+          <div><h3>Full-Stack Developer · Ultra Soft</h3>
+            <p lang="en">Built a warehouse management system: Laravel APIs on the backend and React screens on the frontend, with workflow features for daily inventory work.</p>
+            <p lang="ar">بنيت نظاماً لإدارة المستودعات: واجهات API بـ Laravel في الخلفية وشاشات React في الواجهة، مع ميزات تخدم سير عمل المخزون اليومي.</p></div>
+        </div>
+        <div class="job">
+          <div><div class="when"><span lang="en">Jan 2024 – Jun 2024</span><span lang="ar">يناير 2024 – يونيو 2024</span></div><div class="where"><span lang="en">Remote</span><span lang="ar">عن بُعد</span></div></div>
+          <div><h3>Web Developer · Scope Company</h3>
+            <p lang="en">Worked on Monshaat, the Ministry of Commerce platform for small and medium businesses in Saudi Arabia, using PHP and Drupal.</p>
+            <p lang="ar">عملت على منصة منشآت التابعة لوزارة التجارة لدعم المنشآت الصغيرة والمتوسطة في السعودية، باستخدام PHP وDrupal.</p></div>
+        </div>
+        <div class="job">
+          <div><div class="when">2024</div><div class="where"><span lang="en">On-site</span><span lang="ar">من المقر</span></div></div>
+          <div><h3>Full-Stack Developer · Future Education Group</h3>
+            <p lang="en">Built web applications with Laravel, Node.js and Drupal, found security vulnerabilities in a production system and worked with the team to patch them.</p>
+            <p lang="ar">طوّرت تطبيقات ويب باستخدام Laravel وNode.js وDrupal، واكتشفت ثغرات أمنية في نظام يعمل في الإنتاج وعملت مع الفريق على إصلاحها.</p></div>
+        </div>
+      </div>
+      <p class="edu"><span lang="en"><b>Education:</b> Bachelor's in Management Information Systems, Higher Institute for Advanced Studies, 2020 – 2024</span><span lang="ar"><b>التعليم:</b> بكالوريوس نظم المعلومات الإدارية، المعهد العالي للدراسات المتطورة، 2020 – 2024</span></p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="kicker"><span lang="en">Projects</span><span lang="ar">المشاريع</span></div>
+      <h2><span lang="en">Selected work</span><span lang="ar">أعمال مختارة</span></h2>
+      <div class="projects">
+
+        <article class="proj">
+          <div class="top"><h3>Green Codes HSE Platform</h3><span class="badge"><span lang="en">Saudi enterprise</span><span lang="ar">شركات سعودية</span></span></div>
+          <p lang="en">A health, safety and environment platform used by enterprise clients in Saudi Arabia. I build features across the Laravel backend and React frontend, including Salamtak, the National Housing Company's app for risk reporting and incident tracking.</p>
+          <p lang="ar">منصة للصحة والسلامة والبيئة يستخدمها عملاء من الشركات في السعودية. أطوّر ميزات في الخلفية بـ Laravel والواجهة بـ React، ومنها تطبيق سلامتك للشركة الوطنية للإسكان للإبلاغ عن المخاطر وتتبّع الحوادث.</p>
+          <div class="foot"><div class="tags"><span class="tag">Laravel</span><span class="tag">React</span></div>
+            <div class="plinks"><a class="plink" href="https://greencodes.org/" target="_blank" rel="noopener"><span lang="en">Platform</span><span lang="ar">المنصة</span><svg class="ico"><use href="#i-ext"/></svg></a><a class="plink" href="https://apps.apple.com/sa/app/salamtak-by-nhc/id6757268944" target="_blank" rel="noopener"><span lang="en">Salamtak app</span><span lang="ar">تطبيق سلامتك</span><svg class="ico"><use href="#i-ext"/></svg></a></div></div>
+        </article>
+
+        <article class="proj">
+          <div class="top"><h3><span lang="en">Monshaat</span><span lang="ar">منشآت</span></h3><span class="badge"><span lang="en">Government</span><span lang="ar">جهة حكومية</span></span></div>
+          <p lang="en">The Ministry of Commerce portal for small and medium businesses in Saudi Arabia. I worked on its features and integrations in PHP and Drupal with Scope Company.</p>
+          <p lang="ar">بوابة وزارة التجارة للمنشآت الصغيرة والمتوسطة في السعودية. عملت على ميزاتها وتكاملاتها بـ PHP وDrupal مع شركة Scope.</p>
+          <div class="foot"><div class="tags"><span class="tag">PHP</span><span class="tag">Drupal</span></div>
+            <div class="plinks"><a class="plink" href="https://www.monshaat.gov.sa/ar" target="_blank" rel="noopener"><span lang="en">Live site</span><span lang="ar">الموقع</span><svg class="ico"><use href="#i-ext"/></svg></a></div></div>
+        </article>
+
+        <article class="proj">
+          <div class="top"><h3><span lang="en">Tumouh</span><span lang="ar">طموح</span></h3><span class="badge"><span lang="en">Government</span><span lang="ar">جهة حكومية</span></span></div>
+          <p lang="en">A Saudi government platform under the Ministry of Commerce. I built Laravel modules and REST APIs for it.</p>
+          <p lang="ar">منصة حكومية سعودية تابعة لوزارة التجارة. بنيت لها وحدات Laravel وواجهات REST API.</p>
+          <div class="foot"><div class="tags"><span class="tag">Laravel</span><span class="tag">REST APIs</span></div>
+            <span class="private"><svg class="ico"><use href="#i-lock"/></svg><span lang="en">Private client code</span><span lang="ar">كود خاص بالعميل</span></span></div>
+        </article>
+
+        <article class="proj">
+          <div class="top"><h3><span lang="en">Warehouse Management System</span><span lang="ar">نظام إدارة المستودعات</span></h3><span class="badge">Ultra Soft</span></div>
+          <p lang="en">An inventory and warehouse system. I built the Laravel APIs and the React screens, with workflow features that made day-to-day stock work faster.</p>
+          <p lang="ar">نظام للمخزون والمستودعات. بنيت واجهات API بـ Laravel وشاشات React، مع ميزات لسير العمل تسرّع إدارة المخزون اليومية.</p>
+          <div class="foot"><div class="tags"><span class="tag">Laravel</span><span class="tag">React</span></div>
+            <span class="private"><svg class="ico"><use href="#i-lock"/></svg><span lang="en">Private client code</span><span lang="ar">كود خاص بالعميل</span></span></div>
+        </article>
+
+        <article class="proj">
+          <div class="top"><h3>Galeloo</h3><span class="badge"><span lang="en">Social platform</span><span lang="ar">منصة تواصل</span></span></div>
+          <p lang="en">An Arabic social media platform built around privacy and security. Full-stack work on the Laravel backend and the React frontend.</p>
+          <p lang="ar">منصة تواصل اجتماعي عربية تركّز على الخصوصية والأمان. عمل Full-Stack على الخلفية بـ Laravel والواجهة بـ React.</p>
+          <div class="foot"><div class="tags"><span class="tag">Laravel</span><span class="tag">React</span></div>
+            <div class="plinks"><a class="plink" href="https://galeloo.net/welcome" target="_blank" rel="noopener"><span lang="en">Live site</span><span lang="ar">الموقع</span><svg class="ico"><use href="#i-ext"/></svg></a></div></div>
+        </article>
+
+        <article class="proj">
+          <div class="top"><h3>QA2 Team Portal</h3><span class="badge"><span lang="en">Enterprise</span><span lang="ar">شركات</span></span></div>
+          <p lang="en">A portal for managing teams and workflows, with role-based access control so each user sees only what their role allows.</p>
+          <p lang="ar">بوابة لإدارة الفرق وسير العمل، مع صلاحيات حسب الدور بحيث يرى كل مستخدم ما يسمح به دوره فقط.</p>
+          <div class="foot"><div class="tags"><span class="tag">Laravel</span><span class="tag">React</span></div>
+            <div class="plinks"><a class="plink" href="https://portal.amir-os.com/login" target="_blank" rel="noopener"><span lang="en">Live site</span><span lang="ar">الموقع</span><svg class="ico"><use href="#i-ext"/></svg></a></div></div>
+        </article>
+
+      </div>
+      <p class="more">
+        <span lang="en">Also built: <a href="https://www.softstylebd.com" target="_blank" rel="noopener">Softstyle</a> (e-commerce, React and Laravel) and <a href="https://sparklabdz.com/" target="_blank" rel="noopener">SparkLab</a> (learning platform, React and Laravel). Smaller practice projects are on <a href="https://github.com/Abdalrahman-Abdalnasir" target="_blank" rel="noopener">GitHub</a>.</span>
+        <span lang="ar">أعمال أخرى: <a href="https://www.softstylebd.com" target="_blank" rel="noopener">Softstyle</a> (متجر إلكتروني بـ React وLaravel) و<a href="https://sparklabdz.com/" target="_blank" rel="noopener">SparkLab</a> (منصة تعليمية بـ React وLaravel). والمشاريع التدريبية الأصغر على <a href="https://github.com/Abdalrahman-Abdalnasir" target="_blank" rel="noopener">GitHub</a>.</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="cbox">
+        <div class="kicker"><span lang="en">Contact</span><span lang="ar">تواصل</span></div>
+        <h2><span lang="en">Have a Laravel project or a role in mind?</span><span lang="ar">عندك مشروع Laravel أو وظيفة؟</span></h2>
+        <p><span lang="en">I reply fastest on WhatsApp. Email works too.</span><span lang="ar">أسرع طريقة للتواصل هي واتساب، والبريد الإلكتروني متاح أيضاً.</span></p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://wa.me/201140062724" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp</a>
+          <a class="btn btn-ghost" href="mailto:abdulrahmanabdelnasserfelfel@gmail.com"><svg class="ico"><use href="#i-mail"/></svg><span lang="en">Email</span><span lang="ar">البريد</span></a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/abdalrahman-abdalnasir-5b9301243/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-in"/></svg>LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/Abdalrahman-Abdalnasir" target="_blank" rel="noopener"><svg class="ico"><use href="#i-gh"/></svg>GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="yr">2026</span> <span lang="en">AbdulRahman AbdelNasser · Cairo, Egypt</span><span lang="ar">عبدالرحمن عبدالناصر · القاهرة، مصر</span></div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function setLang(l){
+    root.lang=l; root.dir=(l==='ar')?'rtl':'ltr';
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  var q=new URLSearchParams(location.search).get('lang');
+  var saved=null; try{saved=localStorage.getItem('lang')}catch(e){}
+  setLang(q==='ar'||q==='en'?q:(saved||'en'));
+  document.getElementById('langBtn').addEventListener('click',function(){setLang(root.lang==='ar'?'en':'ar')});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
