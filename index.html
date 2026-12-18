@@ -114,8 +114,8 @@ h2{font-size:clamp(26px,3.4vw,34px);line-height:1.25;margin:8px 0 26px;letter-sp
 .chip .ico{width:14px;height:14px;color:var(--accent)}
 .gh{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
 .gh p{color:var(--muted);margin-bottom:16px}
-.graph{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px;background:#0b1528;border:1px solid var(--line);padding:14px}
-.graph img,.graph svg{min-width:640px;width:100%;height:auto}
+.graph{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px;background:#111;border:1px solid var(--line);padding:14px;scrollbar-color:#2b3b5e transparent;scrollbar-width:thin}
+.graph img{min-width:640px;width:100%;height:auto;filter:invert(1) hue-rotate(180deg)}
 html[dir="rtl"] .graph{direction:ltr}
 .gh .plinks{margin-top:16px}
 
@@ -373,7 +373,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
       <h2><span lang="en">Active on GitHub every day</span><span lang="ar">نشِط على GitHub كل يوم</span></h2>
       <div class="gh">
         <p><span lang="en">My contribution graph for the last year, updated live from GitHub.</span><span lang="ar">خريطة مساهماتي خلال آخر سنة، وتتحدّث تلقائيًا من GitHub.</span></p>
-        <div class="graph" id="ghGraph"><img src="https://ghchart.rshah.org/39d353/Abdalrahman-Abdalnasir" alt="GitHub contribution graph for Abdalrahman-Abdalnasir" loading="lazy" width="663" height="104"></div>
+        <div class="graph" id="ghGraph"><img src="https://ghchart.rshah.org/39d353/Abdalrahman-Abdalnasir" alt="GitHub contribution graph for Abdalrahman-Abdalnasir" width="663" height="104"></div>
         <div class="plinks"><a class="plink" href="https://github.com/Abdalrahman-Abdalnasir" target="_blank" rel="noopener"><span lang="en">View my GitHub profile</span><span lang="ar">افتح حسابي على GitHub</span><svg class="ico flip"><use href="#i-arrow"/></svg></a></div>
       </div>
     </div>
@@ -410,21 +410,10 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
   setLang(q==='ar'||q==='en'?q:(saved||'en'));
   document.getElementById('langBtn').addEventListener('click',function(){setLang(root.lang==='ar'?'en':'ar')});
   document.getElementById('yr').textContent=new Date().getFullYear();
-  // GitHub graph: inline the SVG so empty days match the dark theme; the plain image stays if this fails
+  // GitHub graph: on narrow screens start at the latest months
   var g=document.getElementById('ghGraph');
-  if(g&&window.fetch&&window.DOMParser){
-    fetch('https://ghchart.rshah.org/39d353/Abdalrahman-Abdalnasir').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
-      var d=new DOMParser().parseFromString(t,'image/svg+xml').documentElement;
-      if(!d||d.nodeName.toLowerCase()!=='svg'||!d.querySelectorAll('rect').length)return;
-      d.querySelectorAll('script,foreignObject').forEach(function(n){n.remove()});
-      d.querySelectorAll('rect').forEach(function(x){var st=(x.getAttribute('style')||'')+(x.getAttribute('fill')||'');if(/#eee(eee)?\b/i.test(st)){x.setAttribute('style','fill:#1b2740');x.removeAttribute('fill')}});
-      d.querySelectorAll('text').forEach(function(x){x.setAttribute('style','fill:#94a3b8')});
-      if(!d.getAttribute('viewBox')){var w=d.getAttribute('width'),h=d.getAttribute('height');if(w&&h)d.setAttribute('viewBox','0 0 '+parseFloat(w)+' '+parseFloat(h))}
-      d.removeAttribute('width');d.removeAttribute('height');
-      d.setAttribute('role','img');d.setAttribute('aria-label','GitHub contribution graph');
-      g.replaceChildren(document.importNode(d,true));
-    }).catch(function(){});
-  }
+  function toEnd(){if(g)g.scrollLeft=g.scrollWidth}
+  if(g){var im=g.querySelector('img');if(im){im.addEventListener('load',toEnd);if(im.complete)toEnd()}window.addEventListener('resize',toEnd)}
 })();
 </script>
 </body>
