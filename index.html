@@ -192,7 +192,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
   <div class="wrap hero">
     <span class="pill"><span class="dot"></span><span lang="en">Open to remote roles and freelance work</span><span lang="ar">متاح للعمل عن بُعد والمشاريع الحرة</span></span>
     <h1><span lang="en">AbdulRahman AbdelNasser</span><span lang="ar">عبدالرحمن عبدالناصر</span></h1>
-    <div class="role"><span lang="en">Full-Stack Developer · Laravel, Node.js, React &amp; REST APIs</span><span lang="ar">مطوّر Full-Stack · Laravel وNode.js وReact وواجهات REST API</span></div>
+    <div class="role"><span lang="en">Full-Stack Developer · Laravel, Node.js, React &amp; REST APIs</span><span lang="ar">مطوّر <bdi>Full-Stack</bdi> · <bdi>Laravel</bdi> و<bdi>Node.js</bdi> و<bdi>React</bdi> وواجهات <bdi>REST API</bdi></span></div>
     <p class="lead">
       <span lang="en">I build full web apps: Laravel and Node.js backends, REST APIs and React frontends. For 3+ years I've worked on Saudi government and enterprise platforms, including Monshaat Tumouh and an HSE system used by the National Housing Company. Based in Cairo, Egypt.</span>
       <span lang="ar">أبني تطبيقات ويب كاملة: الخلفية بـ Laravel وNode.js، وواجهات REST API، والواجهة الأمامية بـ React. أعمل منذ أكثر من 3 سنوات على منصات حكومية ومنصات شركات في السعودية، منها منشآت طموح ونظام للسلامة المهنية تستخدمه الشركة الوطنية للإسكان. مقيم في القاهرة.</span>
@@ -413,7 +413,7 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
   // GitHub graph: on narrow screens start at the latest months
   var g=document.getElementById('ghGraph');
   function toEnd(){if(g)g.scrollLeft=g.scrollWidth}
-  if(g){var im=g.querySelector('img');if(im){im.addEventListener('load',toEnd);if(im.complete)toEnd()}window.addEventListener('resize',toEnd)}
+  if(g){var im=g.querySelector('img');if(im){im.addEventListener('load',function(){toEnd();setTimeout(toEnd,400)});if(im.complete)toEnd()}window.addEventListener('resize',toEnd)}
 })();
 </script>
 </body>
