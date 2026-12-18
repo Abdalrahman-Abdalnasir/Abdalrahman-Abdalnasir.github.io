@@ -22,6 +22,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
 body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
 html[lang="ar"] body{font-family:"IBM Plex Sans Arabic",var(--font);line-height:1.8}
 a{color:inherit;text-decoration:none}
@@ -51,7 +52,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(11,17,32,.82);backdrop-f
 .btn-sm{padding:8px 14px;font-size:14px}
 
 /* hero */
-.hero{padding:88px 0 64px}
+.hero{padding-top:88px;padding-bottom:64px}
 .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted);background:var(--bg2)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(52,211,153,.15)}
 h1{font-size:clamp(34px,5.4vw,56px);line-height:1.12;margin:22px 0 10px;letter-spacing:-.02em;font-weight:800}
@@ -104,9 +105,19 @@ h2{font-size:clamp(26px,3.4vw,34px);line-height:1.25;margin:8px 0 26px;letter-sp
 .plink{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-weight:600;font-size:14px}
 .plink:hover{text-decoration:underline}
 .private{font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
-.more{margin-top:18px;color:var(--muted);font-size:15px}
-.more a{color:var(--accent)}
-.more a:hover{text-decoration:underline}
+.practice{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.practice h3{font-size:18px;margin-bottom:4px}
+.practice p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:14px;padding:6px 12px;border-radius:999px;background:#0b1528;border:1px solid var(--line);color:#cbd5e1;transition:border-color .15s,color .15s}
+.chip:hover{border-color:var(--accent);color:var(--text)}
+.chip .ico{width:14px;height:14px;color:var(--accent)}
+.gh{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.gh p{color:var(--muted);margin-bottom:16px}
+.graph{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px;background:#0b1528;border:1px solid var(--line);padding:14px}
+.graph img,.graph svg{min-width:640px;width:100%;height:auto}
+html[dir="rtl"] .graph{direction:ltr}
+.gh .plinks{margin-top:16px}
 
 .contact{background:linear-gradient(180deg,var(--bg2),var(--bg));}
 .cbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:40px;text-align:center}
@@ -118,10 +129,22 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
   .skills{grid-template-columns:repeat(2,1fr)}
   .projects{grid-template-columns:1fr}
   .job{grid-template-columns:1fr;gap:6px}
-  .links{display:none}
+  .nav{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;row-gap:8px}
+  .links{order:3;width:100%;gap:18px;overflow-x:auto;white-space:nowrap;font-size:14px;padding-bottom:2px;scrollbar-width:none}
+  .links::-webkit-scrollbar{display:none}
+  section{scroll-margin-top:100px}
 }
 @media (max-width:560px){
-  .hero{padding:56px 0 44px}
+  .hero{padding-top:44px;padding-bottom:40px}
+  .wrap{padding:0 18px}
+  .lead{font-size:16.5px}
+  .cta .btn{flex:1 1 100%;justify-content:center}
+  section{padding:56px 0}
+  .proj{padding:20px}
+  .shot{margin:-20px -20px 16px}
+  .job{padding:18px}
+  .skill,.fact{padding:18px}
+  .pill{font-size:13px}
   .facts{grid-template-columns:1fr}
   .skills{grid-template-columns:1fr}
   .cbox{padding:28px 18px}
@@ -322,10 +345,37 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
         </article>
 
       </div>
-      <p class="more">
-        <span lang="en">Smaller practice projects are on <a href="https://github.com/Abdalrahman-Abdalnasir" target="_blank" rel="noopener">GitHub</a>.</span>
-        <span lang="ar">والمشاريع التدريبية الأصغر على <a href="https://github.com/Abdalrahman-Abdalnasir" target="_blank" rel="noopener">GitHub</a>.</span>
-      </p>
+      <div class="practice">
+        <h3><span lang="en">Practice projects</span><span lang="ar">مشاريع تدريبية</span></h3>
+        <p><span lang="en">Smaller sites and apps I built while learning. Each one opens live or on GitHub.</span><span lang="ar">مواقع وتطبيقات أصغر بنيتها أثناء التعلّم، وكل منها يفتح مباشرة أو على GitHub.</span></p>
+        <div class="chips">
+          <a class="chip" href="https://abdulrahman-felfel-tourist.netlify.app/" target="_blank" rel="noopener">Tourist Site<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdulrahman-felfel.netlify.app/home" target="_blank" rel="noopener">Educational Center<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdulrahman-felfel-peoduct-managment.netlify.app/" target="_blank" rel="noopener">Product Management System<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://github.com/Abdalrahman-Abdalnasir/Restaurant-Management-System" target="_blank" rel="noopener">Restaurant Management System<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/coffee-shop-website-design/" target="_blank" rel="noopener">Coffee Shop Website<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/GameX-Gaming-website/" target="_blank" rel="noopener">GameX Gaming Website<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/Filmlane-Best-movie-collections/" target="_blank" rel="noopener">Filmlane Movies<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/memory-game/" target="_blank" rel="noopener">Memory Game<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/Restaurant-website-template/" target="_blank" rel="noopener">Restaurant Website Template<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/Professional-website-design/" target="_blank" rel="noopener">Professional Website Design<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/FrontEnd-Professional-site/" target="_blank" rel="noopener">FrontEnd Professional Site<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/FrontEnd-projects-Professional-site/" target="_blank" rel="noopener">FrontEnd Projects Professional Site<svg class="ico"><use href="#i-ext"/></svg></a>
+          <a class="chip" href="https://abdalrahman-abdalnasir.github.io/FrontEnd-projects-1/" target="_blank" rel="noopener">FrontEnd Projects 1<svg class="ico"><use href="#i-ext"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="activity">
+    <div class="wrap">
+      <div class="kicker">GitHub</div>
+      <h2><span lang="en">Active on GitHub every day</span><span lang="ar">نشِط على GitHub كل يوم</span></h2>
+      <div class="gh">
+        <p><span lang="en">My contribution graph for the last year, updated live from GitHub.</span><span lang="ar">خريطة مساهماتي خلال آخر سنة، وتتحدّث تلقائيًا من GitHub.</span></p>
+        <div class="graph" id="ghGraph"><img src="https://ghchart.rshah.org/39d353/Abdalrahman-Abdalnasir" alt="GitHub contribution graph for Abdalrahman-Abdalnasir" loading="lazy" width="663" height="104"></div>
+        <div class="plinks"><a class="plink" href="https://github.com/Abdalrahman-Abdalnasir" target="_blank" rel="noopener"><span lang="en">View my GitHub profile</span><span lang="ar">افتح حسابي على GitHub</span><svg class="ico flip"><use href="#i-arrow"/></svg></a></div>
+      </div>
     </div>
   </section>
 
@@ -360,6 +410,21 @@ footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
   setLang(q==='ar'||q==='en'?q:(saved||'en'));
   document.getElementById('langBtn').addEventListener('click',function(){setLang(root.lang==='ar'?'en':'ar')});
   document.getElementById('yr').textContent=new Date().getFullYear();
+  // GitHub graph: inline the SVG so empty days match the dark theme; the plain image stays if this fails
+  var g=document.getElementById('ghGraph');
+  if(g&&window.fetch&&window.DOMParser){
+    fetch('https://ghchart.rshah.org/39d353/Abdalrahman-Abdalnasir').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+      var d=new DOMParser().parseFromString(t,'image/svg+xml').documentElement;
+      if(!d||d.nodeName.toLowerCase()!=='svg'||!d.querySelectorAll('rect').length)return;
+      d.querySelectorAll('script,foreignObject').forEach(function(n){n.remove()});
+      d.querySelectorAll('rect').forEach(function(x){var st=(x.getAttribute('style')||'')+(x.getAttribute('fill')||'');if(/#eee(eee)?\b/i.test(st)){x.setAttribute('style','fill:#1b2740');x.removeAttribute('fill')}});
+      d.querySelectorAll('text').forEach(function(x){x.setAttribute('style','fill:#94a3b8')});
+      if(!d.getAttribute('viewBox')){var w=d.getAttribute('width'),h=d.getAttribute('height');if(w&&h)d.setAttribute('viewBox','0 0 '+parseFloat(w)+' '+parseFloat(h))}
+      d.removeAttribute('width');d.removeAttribute('height');
+      d.setAttribute('role','img');d.setAttribute('aria-label','GitHub contribution graph');
+      g.replaceChildren(document.importNode(d,true));
+    }).catch(function(){});
+  }
 })();
 </script>
 </body>
